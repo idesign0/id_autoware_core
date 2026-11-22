@@ -14,7 +14,7 @@
         <link rel="prev" href="../../">
       
       
-        <link rel="next" href="../../../autoware_component_interface_specs/">
+        <link rel="next" href="../../../autoware_component_interface_admission/">
       
       
         
@@ -516,7 +516,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../../../testing/autoware_planning_test_manager/" class="md-tabs__link">
+        <a href="../../../../testing/autoware_pyplot/" class="md-tabs__link">
           
   
   
@@ -1256,6 +1256,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1633,72 +1637,6 @@
   
 </li>
         
-      </ul>
-    </nav>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#run-and-verify-that-standard-ros-2-behavior-works-correctly" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Run and verify that standard ROS 2 behavior works correctly
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#for-agnocastros2-bridge-setup" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        For Agnocast/ROS2 bridge setup
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#run-and-verify-behavior" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Run and verify behavior
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#you-can-skip-this-if-you-have-already-done-these-above" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        You can skip this if you have already done these above.
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#run-with-enable_agnocast1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Run with ENABLE_AGNOCAST=1
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Run with ENABLE_AGNOCAST=1">
-      <ul class="md-nav__list">
-        
           <li class="md-nav__item">
   <a href="#method-2-agnocast_wrappernode-inheritance-review-procedure" class="md-nav__link">
     <span class="md-ellipsis">
@@ -1707,6 +1645,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -1834,6 +1777,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#generic-type-erased-publishersubscriber-creation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generic (type-erased) Publisher/Subscriber Creation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#31-polling-subscribers-polling-free-functions" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1843,28 +1797,6 @@
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#include" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        include 
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="include">
-      <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#message-allocation" class="md-nav__link">
@@ -1885,6 +1817,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -1911,28 +1848,6 @@
   
 </li>
         
-      </ul>
-    </nav>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#include_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        include 
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="include">
-      <ul class="md-nav__list">
-        
           <li class="md-nav__item">
   <a href="#method-2-agnocast_wrappernode-inheritance" class="md-nav__link">
     <span class="md-ellipsis">
@@ -1943,23 +1858,6 @@
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#include_2" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        include 
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="include">
-      <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#comparison-table" class="md-nav__link">
@@ -1980,6 +1878,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -2106,39 +2009,6 @@
   
 </li>
         
-      </ul>
-    </nav>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#include-agnocast_envlaunchpy" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Include agnocast_env.launch.py
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#use-the-provided-variables" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Use the provided variables
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Use the provided variables">
-      <ul class="md-nav__list">
-        
           <li class="md-nav__item">
   <a href="#parameters_1" class="md-nav__link">
     <span class="md-ellipsis">
@@ -2147,6 +2017,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -2287,14 +2162,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../autoware_component_interface_specs/" class="md-nav__link ">
+            <a href="../../../autoware_component_interface_admission/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Autoware component interface specs
+    Autoware component interface admission
   
 
     
@@ -2311,7 +2186,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware component interface specs
+    Autoware component interface admission
   
 
           </label>
@@ -2362,14 +2237,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../autoware_component_interface_utils/" class="md-nav__link ">
+            <a href="../../../autoware_component_interface_specs/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Autoware component interface utils
+    Autoware component interface specs
   
 
     
@@ -2386,7 +2261,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware component interface utils
+    Autoware component interface specs
   
 
           </label>
@@ -2437,6 +2312,81 @@
         
           
           <div class="md-nav__link md-nav__container">
+            <a href="../../../autoware_component_interface_utils/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Autoware component interface utils
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Autoware component interface utils
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
             <a href="../../../autoware_geography_utils/" class="md-nav__link ">
               
   
@@ -2456,8 +2406,8 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_4">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2506,10 +2456,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_5" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_6" >
         
           
-          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3_6" id="__nav_3_6_label" tabindex="">
             
   
   
@@ -2527,8 +2477,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2605,7 +2555,7 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_6" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_7" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -2628,87 +2578,12 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Autoware interface spec lint
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-    
-    
-    
-      
-      
-        
-          
-          
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_7" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../../../autoware_interpolation/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Autoware interpolation
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-          </div>
-        
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_7_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_3_7">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware interpolation
+    Autoware interface spec lint
   
 
           </label>
@@ -2759,14 +2634,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../autoware_kalman_filter/" class="md-nav__link ">
+            <a href="../../../autoware_interpolation/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Autoware kalman filter
+    Autoware interpolation
   
 
     
@@ -2783,7 +2658,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware kalman filter
+    Autoware interpolation
   
 
           </label>
@@ -2834,6 +2709,81 @@
         
           
           <div class="md-nav__link md-nav__container">
+            <a href="../../../autoware_kalman_filter/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Autoware kalman filter
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Autoware kalman filter
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_10" >
+        
+          
+          <div class="md-nav__link md-nav__container">
             <a href="../../../autoware_lanelet2_utils/" class="md-nav__link ">
               
   
@@ -2853,12 +2803,87 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_9">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_10">
             <span class="md-nav__icon md-icon"></span>
             
   
     Autoware lanelet2 utils
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_11" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../autoware_map_height_fitter/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Autoware map height fitter
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Autoware map height fitter
   
 
           </label>
@@ -2907,7 +2932,7 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_10" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_12" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -2929,14 +2954,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_3_10" id="__nav_3_10_label" tabindex="">
+              <label class="md-nav__link " for="__nav_3_12" id="__nav_3_12_label" tabindex="">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_10_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_10">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_12">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2974,10 +2999,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_10_2" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_12_2" >
         
           
-          <label class="md-nav__link" for="__nav_3_10_2" id="__nav_3_10_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_12_2" id="__nav_3_12_2_label" tabindex="0">
             
   
   
@@ -2995,8 +3020,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_10_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_10_2">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_12_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_12_2">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3032,10 +3057,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_10_2_1" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_12_2_1" >
         
           
-          <label class="md-nav__link" for="__nav_3_10_2_1" id="__nav_3_10_2_1_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_12_2_1" id="__nav_3_12_2_1_label" tabindex="0">
             
   
   
@@ -3053,8 +3078,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_3_10_2_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_10_2_1">
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_3_12_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_12_2_1">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3147,7 +3172,7 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_11" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_13" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -3170,8 +3195,8 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_11_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_11">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_13">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3222,7 +3247,7 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_12" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_14" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -3245,8 +3270,8 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_12_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_12">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_14">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3295,10 +3320,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_13" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_15" >
         
           
-          <label class="md-nav__link" for="__nav_3_13" id="__nav_3_13_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3_15" id="__nav_3_15_label" tabindex="">
             
   
   
@@ -3316,8 +3341,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_13_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_13">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_15">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3353,10 +3378,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_13_1" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_15_1" >
         
           
-          <label class="md-nav__link" for="__nav_3_13_1" id="__nav_3_13_1_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_15_1" id="__nav_3_15_1_label" tabindex="0">
             
   
   
@@ -3374,8 +3399,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_13_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_13_1">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_15_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_15_1">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3460,7 +3485,7 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_14" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_16" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -3483,8 +3508,8 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_14_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_14">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_16_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_16">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3535,7 +3560,7 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_15" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_17" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -3558,8 +3583,8 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_15_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_15">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_17_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_17">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3608,10 +3633,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_16" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_18" >
         
           
-          <label class="md-nav__link" for="__nav_3_16" id="__nav_3_16_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3_18" id="__nav_3_18_label" tabindex="">
             
   
   
@@ -3629,8 +3654,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_16_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_16">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_18_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_18">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3666,10 +3691,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_16_1" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_18_1" >
         
           
-          <label class="md-nav__link" for="__nav_3_16_1" id="__nav_3_16_1_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_18_1" id="__nav_3_18_1_label" tabindex="0">
             
   
   
@@ -3687,8 +3712,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_16_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_16_1">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_18_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_18_1">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3775,7 +3800,7 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_17" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_19" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -3797,14 +3822,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_3_17" id="__nav_3_17_label" tabindex="">
+              <label class="md-nav__link " for="__nav_3_19" id="__nav_3_19_label" tabindex="">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_17_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_17">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_19_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_19">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3842,10 +3867,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_17_2" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_19_2" >
         
           
-          <label class="md-nav__link" for="__nav_3_17_2" id="__nav_3_17_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_19_2" id="__nav_3_19_2_label" tabindex="0">
             
   
   
@@ -3863,8 +3888,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_17_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_17_2">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_19_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_19_2">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -3949,7 +3974,7 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_18" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_20" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -3972,8 +3997,8 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_18_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_18">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_20_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_20">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -4024,7 +4049,7 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_19" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_21" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -4047,8 +4072,8 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_19_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_19">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_21_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_21">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -5309,8 +5334,6 @@
       
         
       
-        
-      
     
     
     
@@ -5534,14 +5557,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../../map/autoware_map_height_fitter/" class="md-nav__link ">
+            <a href="../../../../map/autoware_map_loader/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Autoware map height fitter
+    Autoware map loader
   
 
     
@@ -5558,7 +5581,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware map height fitter
+    Autoware map loader
   
 
           </label>
@@ -5606,78 +5629,6 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../../map/autoware_map_loader/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Autoware map loader
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Autoware map loader
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_5" >
-        
-          
-          <div class="md-nav__link md-nav__container">
             <a href="../../../../map/autoware_map_projection_loader/" class="md-nav__link ">
               
   
@@ -5697,8 +5648,8 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -6214,6 +6165,8 @@
       
         
       
+        
+      
     
     
     
@@ -6653,14 +6606,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../../planning/autoware_planning_topic_converter/" class="md-nav__link ">
+            <a href="../../../../planning/autoware_planning_test_manager/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Autoware planning topic converter
+    Autoware planning test manager
   
 
     
@@ -6677,7 +6630,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware planning topic converter
+    Autoware planning test manager
   
 
           </label>
@@ -6725,14 +6678,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../../planning/autoware_route_handler/" class="md-nav__link ">
+            <a href="../../../../planning/autoware_planning_topic_converter/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Autoware route handler
+    Autoware planning topic converter
   
 
     
@@ -6749,7 +6702,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware route handler
+    Autoware planning topic converter
   
 
           </label>
@@ -6797,14 +6750,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../../planning/autoware_velocity_smoother/" class="md-nav__link ">
+            <a href="../../../../planning/autoware_route_handler/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Autoware velocity smoother
+    Autoware route handler
   
 
     
@@ -6821,7 +6774,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware velocity smoother
+    Autoware route handler
   
 
           </label>
@@ -6847,9 +6800,7 @@
     
       
         
-      
-        
-      
+          
         
       
     
@@ -6870,14 +6821,15 @@
         <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8_9" >
         
           
-          <label class="md-nav__link" for="__nav_8_9" id="__nav_8_9_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../planning/autoware_velocity_smoother/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
     
   
-    Behavior velocity planner
+    Autoware velocity smoother
   
 
     
@@ -6885,234 +6837,21 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_9_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_8_9">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Behavior velocity planner
+    Autoware velocity smoother
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8_9_1" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../../../../planning/behavior_velocity_planner/autoware_behavior_velocity_planner/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Autoware behavior velocity planner
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_8_9_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8_9_1">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Autoware behavior velocity planner
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8_9_2" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../../../../planning/behavior_velocity_planner/autoware_behavior_velocity_planner_common/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Autoware behavior velocity planner common
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_8_9_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8_9_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Autoware behavior velocity planner common
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-          
-        
-      
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8_9_3" >
-        
-          
-          <div class="md-nav__link md-nav__container">
-            <a href="../../../../planning/behavior_velocity_planner/autoware_behavior_velocity_stop_line_module/" class="md-nav__link ">
-              
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Autoware behavior velocity stop line module
-  
-
-    
-  </span>
-  
-  
-
-            </a>
-            
-          </div>
-        
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_8_9_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8_9_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Autoware behavior velocity stop line module
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
               
             
           </ul>
@@ -7163,7 +6902,7 @@
   <span class="md-ellipsis">
     
   
-    Motion velocity planner
+    Behavior velocity planner
   
 
     
@@ -7179,7 +6918,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Motion velocity planner
+    Behavior velocity planner
   
 
           </label>
@@ -7217,14 +6956,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../../planning/motion_velocity_planner/autoware_motion_velocity_obstacle_stop_module/" class="md-nav__link ">
+            <a href="../../../../planning/behavior_velocity_planner/autoware_behavior_velocity_planner/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Autoware motion velocity obstacle stop module
+    Autoware behavior velocity planner
   
 
     
@@ -7241,7 +6980,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware motion velocity obstacle stop module
+    Autoware behavior velocity planner
   
 
           </label>
@@ -7289,14 +7028,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../../planning/motion_velocity_planner/autoware_motion_velocity_planner/" class="md-nav__link ">
+            <a href="../../../../planning/behavior_velocity_planner/autoware_behavior_velocity_planner_common/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Autoware motion velocity planner
+    Autoware behavior velocity planner common
   
 
     
@@ -7313,7 +7052,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware motion velocity planner
+    Autoware behavior velocity planner common
   
 
           </label>
@@ -7361,6 +7100,292 @@
         
           
           <div class="md-nav__link md-nav__container">
+            <a href="../../../../planning/behavior_velocity_planner/autoware_behavior_velocity_stop_line_module/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Autoware behavior velocity stop line module
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_8_10_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_10_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Autoware behavior velocity stop line module
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_11" id="__nav_8_11_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Motion velocity planner
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Motion velocity planner
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8_11_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../planning/motion_velocity_planner/autoware_motion_velocity_obstacle_stop_module/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Autoware motion velocity obstacle stop module
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_8_11_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_11_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Autoware motion velocity obstacle stop module
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8_11_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../planning/motion_velocity_planner/autoware_motion_velocity_planner/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Autoware motion velocity planner
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_8_11_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_11_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Autoware motion velocity planner
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8_11_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
             <a href="../../../../planning/motion_velocity_planner/autoware_motion_velocity_planner_common/" class="md-nav__link ">
               
   
@@ -7380,8 +7405,8 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_8_10_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8_10_3">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_8_11_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_11_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -7866,8 +7891,6 @@
       
         
       
-        
-      
     
     
     
@@ -7947,14 +7970,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../../testing/autoware_planning_test_manager/" class="md-nav__link ">
+            <a href="../../../../testing/autoware_pyplot/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Autoware planning test manager
+    Autoware pyplot
   
 
     
@@ -7971,7 +7994,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware planning test manager
+    Autoware pyplot
   
 
           </label>
@@ -8019,14 +8042,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../../testing/autoware_pyplot/" class="md-nav__link ">
+            <a href="../../../../testing/autoware_test_node/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Autoware pyplot
+    Autoware test node
   
 
     
@@ -8043,7 +8066,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware pyplot
+    Autoware test node
   
 
           </label>
@@ -8091,14 +8114,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../../testing/autoware_test_node/" class="md-nav__link ">
+            <a href="../../../../testing/autoware_test_utils/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Autoware test node
+    Autoware test utils
   
 
     
@@ -8115,7 +8138,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware test node
+    Autoware test utils
   
 
           </label>
@@ -8140,8 +8163,6 @@
     
     
       
-        
-          
         
       
     
@@ -8162,15 +8183,14 @@
         <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_10_4" >
         
           
-          <div class="md-nav__link md-nav__container">
-            <a href="../../../../testing/autoware_test_utils/" class="md-nav__link ">
-              
+          <label class="md-nav__link" for="__nav_10_4" id="__nav_10_4_label" tabindex="0">
+            
   
   
   <span class="md-ellipsis">
     
   
-    Autoware test utils
+    Autoware testing
   
 
     
@@ -8178,83 +8198,14 @@
   
   
 
-            </a>
-            
-          </div>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_10_4_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_10_4">
             <span class="md-nav__icon md-icon"></span>
             
   
-    Autoware test utils
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_10_5" >
-        
-          
-          <label class="md-nav__link" for="__nav_10_5" id="__nav_10_5_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Autoware testing
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_10_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_10_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
     Autoware testing
   
 
@@ -8287,10 +8238,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_10_5_1" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_10_4_1" >
         
           
-          <label class="md-nav__link" for="__nav_10_5_1" id="__nav_10_5_1_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_10_4_1" id="__nav_10_4_1_label" tabindex="0">
             
   
   
@@ -8308,8 +8259,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_10_5_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_10_5_1">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_10_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10_4_1">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8666,72 +8617,6 @@
   
 </li>
         
-      </ul>
-    </nav>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#run-and-verify-that-standard-ros-2-behavior-works-correctly" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Run and verify that standard ROS 2 behavior works correctly
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#for-agnocastros2-bridge-setup" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        For Agnocast/ROS2 bridge setup
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#run-and-verify-behavior" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Run and verify behavior
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#you-can-skip-this-if-you-have-already-done-these-above" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        You can skip this if you have already done these above.
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#run-with-enable_agnocast1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Run with ENABLE_AGNOCAST=1
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Run with ENABLE_AGNOCAST=1">
-      <ul class="md-nav__list">
-        
           <li class="md-nav__item">
   <a href="#method-2-agnocast_wrappernode-inheritance-review-procedure" class="md-nav__link">
     <span class="md-ellipsis">
@@ -8740,6 +8625,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -8867,6 +8757,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#generic-type-erased-publishersubscriber-creation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generic (type-erased) Publisher/Subscriber Creation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#31-polling-subscribers-polling-free-functions" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -8876,28 +8777,6 @@
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#include" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        include 
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="include">
-      <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#message-allocation" class="md-nav__link">
@@ -8918,6 +8797,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -8944,28 +8828,6 @@
   
 </li>
         
-      </ul>
-    </nav>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#include_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        include 
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="include">
-      <ul class="md-nav__list">
-        
           <li class="md-nav__item">
   <a href="#method-2-agnocast_wrappernode-inheritance" class="md-nav__link">
     <span class="md-ellipsis">
@@ -8976,23 +8838,6 @@
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#include_2" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        include 
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="include">
-      <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#comparison-table" class="md-nav__link">
@@ -9013,6 +8858,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -9139,39 +8989,6 @@
   
 </li>
         
-      </ul>
-    </nav>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#include-agnocast_envlaunchpy" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Include agnocast_env.launch.py
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#use-the-provided-variables" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Use the provided variables
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Use the provided variables">
-      <ul class="md-nav__list">
-        
           <li class="md-nav__item">
   <a href="#parameters_1" class="md-nav__link">
     <span class="md-ellipsis">
@@ -9180,6 +8997,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -9399,12 +9221,12 @@
 <ul>
 <li>Base class changed to <strong><code>autoware::agnocast_wrapper::Node</code></strong> → <strong>Method 2: agnocast_wrapper::Node Inheritance</strong></li>
 </ul>
-<p>```cpp
-// Method 1
-class MyNode : public rclcpp::Node</p>
-<p>// Method 2
-class MyNode : public autoware::agnocast_wrapper::Node
-```</p>
+<div class="highlight"><pre><span></span><code><span class="c1">// Method 1</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">MyNode</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">rclcpp</span><span class="o">::</span><span class="n">Node</span>
+
+<span class="c1">// Method 2</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">MyNode</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">autoware</span><span class="o">::</span><span class="n">agnocast_wrapper</span><span class="o">::</span><span class="n">Node</span>
+</code></pre></div>
 <p>Once identified, proceed to the corresponding review procedure below.</p>
 <p> </p>
 <hr>
@@ -9422,10 +9244,10 @@ class MyNode : public autoware::agnocast_wrapper::Node
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Member variable types: <code>rclcpp::Publisher&lt;M&gt;::SharedPtr</code> → <code>AUTOWARE_PUBLISHER_PTR(M)</code> etc.</li>
 </ul>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Creation: <code>this-&gt;create_publisher</code> → <code>AUTOWARE_CREATE_PUBLISHER2</code> / <code>AUTOWARE_CREATE_PUBLISHER3</code> etc.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Creation: <code>this-&gt;create_publisher</code> → <code>AUTOWARE_CREATE_PUBLISHER2</code> / <code>AUTOWARE_CREATE_PUBLISHER3</code> etc. (a type-erased topic uses <code>AUTOWARE_CREATE_GENERIC_PUBLISHER3/4</code> / <code>AUTOWARE_CREATE_GENERIC_SUBSCRIPTION</code> instead — see Part 2 Section 3)</li>
 </ul>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Callback arguments: <code>const SharedPtr</code> / <code>UniquePtr</code> → <code>AUTOWARE_MESSAGE_CONST_SHARED_PTR</code> / <code>AUTOWARE_MESSAGE_UNIQUE_PTR</code> (callbacks taking <code>const MessageT &amp;</code> can keep their signature unchanged)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Callback arguments: <code>const SharedPtr</code> / <code>UniquePtr</code> → <code>AUTOWARE_MESSAGE_CONST_SHARED_PTR</code> / <code>AUTOWARE_MESSAGE_UNIQUE_PTR</code> (callbacks taking <code>const MessageT &amp;</code> can keep their signature unchanged, and so can <code>Message::ConstSharedPtr</code>)</li>
 </ul>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Message allocation (if publisher exists): <code>std::make_unique&lt;M&gt;()</code> → <code>ALLOCATE_OUTPUT_MESSAGE_UNIQUE(pub_)</code></li>
@@ -9439,11 +9261,10 @@ class MyNode : public autoware::agnocast_wrapper::Node
 <p> </p>
 <p><strong>1. Build and run with <code>ENABLE_AGNOCAST=0</code> (or unset) (recommended)</strong></p>
 <p>The most important test: verify that the build does not break in environments without Agnocast.</p>
-<p>```bash
-unset ENABLE_AGNOCAST  # or export ENABLE_AGNOCAST=0
-colcon build --symlink-install --packages-select <target_package></target_package></p>
-<h1 id="run-and-verify-that-standard-ros-2-behavior-works-correctly">Run and verify that standard ROS 2 behavior works correctly<a class="headerlink" href="#run-and-verify-that-standard-ros-2-behavior-works-correctly" title="Permanent link">#</a></h1>
-<p>```</p>
+<div class="highlight"><pre><span></span><code><span class="nb">unset</span><span class="w"> </span>ENABLE_AGNOCAST<span class="w">  </span><span class="c1"># or export ENABLE_AGNOCAST=0</span>
+colcon<span class="w"> </span>build<span class="w"> </span>--symlink-install<span class="w"> </span>--packages-select<span class="w"> </span>&lt;target_package&gt;
+<span class="c1"># Run and verify that standard ROS 2 behavior works correctly</span>
+</code></pre></div>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Build succeeds</li>
 </ul>
@@ -9456,17 +9277,20 @@ colcon build --symlink-install --packages-select <target_package></target_packag
 <blockquote>
 <p><strong>Note:</strong> When switching the <code>ENABLE_AGNOCAST</code> value and rebuilding, delete the <code>build/</code> and <code>install/</code> directories of both the target package and <code>autoware_agnocast_wrapper</code> before building. Since <code>ENABLE_AGNOCAST</code> is an environment variable (not a CMake variable), the previous setting may remain in the build cache, causing inconsistencies.</p>
 </blockquote>
-<p>```bash
-export ENABLE_AGNOCAST=1</p>
-<p>rm -rf build/autoware_agnocast_wrapper install/autoware_agnocast_wrapper
-rm -rf build/<target_package> install/<target_package></target_package></target_package></p>
-<h1 id="for-agnocastros2-bridge-setup">For Agnocast/ROS2 bridge setup<a class="headerlink" href="#for-agnocastros2-bridge-setup" title="Permanent link">#</a></h1>
-<p>sudo sysctl -w fs.mqueue.msg_max=256
-sudo sysctl -w fs.mqueue.queues_max=1024</p>
-<p>colcon build --symlink-install --packages-select autoware_agnocast_wrapper <target_package></target_package></p>
-<p>export ENABLE_AGNOCAST=0  # Fall back to ROS 2 at runtime</p>
-<h1 id="run-and-verify-behavior">Run and verify behavior<a class="headerlink" href="#run-and-verify-behavior" title="Permanent link">#</a></h1>
-<p>```</p>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">ENABLE_AGNOCAST</span><span class="o">=</span><span class="m">1</span>
+
+rm<span class="w"> </span>-rf<span class="w"> </span>build/autoware_agnocast_wrapper<span class="w"> </span>install/autoware_agnocast_wrapper
+rm<span class="w"> </span>-rf<span class="w"> </span>build/&lt;target_package&gt;<span class="w"> </span>install/&lt;target_package&gt;
+
+<span class="c1"># For Agnocast/ROS2 bridge setup</span>
+sudo<span class="w"> </span>sysctl<span class="w"> </span>-w<span class="w"> </span>fs.mqueue.msg_max<span class="o">=</span><span class="m">256</span>
+sudo<span class="w"> </span>sysctl<span class="w"> </span>-w<span class="w"> </span>fs.mqueue.queues_max<span class="o">=</span><span class="m">1024</span>
+
+colcon<span class="w"> </span>build<span class="w"> </span>--symlink-install<span class="w"> </span>--packages-select<span class="w"> </span>autoware_agnocast_wrapper<span class="w"> </span>&lt;target_package&gt;
+
+<span class="nb">export</span><span class="w"> </span><span class="nv">ENABLE_AGNOCAST</span><span class="o">=</span><span class="m">0</span><span class="w">  </span><span class="c1"># Fall back to ROS 2 at runtime</span>
+<span class="c1"># Run and verify behavior</span>
+</code></pre></div>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Build succeeds</li>
 </ul>
@@ -9476,14 +9300,15 @@ sudo sysctl -w fs.mqueue.queues_max=1024</p>
 <p> </p>
 <p><strong>3. Build and run with <code>ENABLE_AGNOCAST=1</code> (if possible)</strong></p>
 <p>Verify that Agnocast communication works correctly. Requires Agnocast environment setup (see below).</p>
-<p>```bash
-export ENABLE_AGNOCAST=1</p>
-<h1 id="you-can-skip-this-if-you-have-already-done-these-above">You can skip this if you have already done these above.<a class="headerlink" href="#you-can-skip-this-if-you-have-already-done-these-above" title="Permanent link">#</a></h1>
-<p>sudo sysctl -w fs.mqueue.msg_max=256
-sudo sysctl -w fs.mqueue.queues_max=1024</p>
-<p>colcon build --symlink-install --packages-select <target_package></target_package></p>
-<h1 id="run-with-enable_agnocast1">Run with ENABLE_AGNOCAST=1<a class="headerlink" href="#run-with-enable_agnocast1" title="Permanent link">#</a></h1>
-<p>```</p>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">ENABLE_AGNOCAST</span><span class="o">=</span><span class="m">1</span>
+
+<span class="c1"># You can skip this if you have already done these above.</span>
+sudo<span class="w"> </span>sysctl<span class="w"> </span>-w<span class="w"> </span>fs.mqueue.msg_max<span class="o">=</span><span class="m">256</span>
+sudo<span class="w"> </span>sysctl<span class="w"> </span>-w<span class="w"> </span>fs.mqueue.queues_max<span class="o">=</span><span class="m">1024</span>
+
+colcon<span class="w"> </span>build<span class="w"> </span>--symlink-install<span class="w"> </span>--packages-select<span class="w"> </span>&lt;target_package&gt;
+<span class="c1"># Run with ENABLE_AGNOCAST=1</span>
+</code></pre></div>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> <code>ros2 topic list_agnocast</code> shows <code>(Agnocast enabled)</code> for the target topic</li>
 </ul>
@@ -9506,22 +9331,22 @@ sudo sysctl -w fs.mqueue.queues_max=1024</p>
 <p>To perform verification item 3, the following Agnocast environment is required:</p>
 <p> </p>
 <p><strong>Agnocast kernel module check:</strong></p>
-<p><code>bash
-$ lsmod | grep agnocast
-agnocast              835584  0</code></p>
+<div class="highlight"><pre><span></span><code>$<span class="w"> </span>lsmod<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>agnocast
+agnocast<span class="w">              </span><span class="m">835584</span><span class="w">  </span><span class="m">0</span>
+</code></pre></div>
 <p>If not shown:</p>
-<p><code>bash
-sudo add-apt-repository ppa:t4-system-software/agnocast
-sudo apt update
-sudo apt install agnocast-kmod-v2.3  # Match the version in autoware.repos
-sudo modprobe agnocast</code></p>
+<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>add-apt-repository<span class="w"> </span>ppa:t4-system-software/agnocast
+sudo<span class="w"> </span>apt<span class="w"> </span>update
+sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>agnocast-kmod-v2.3<span class="w">  </span><span class="c1"># Match the version in autoware.repos</span>
+sudo<span class="w"> </span>modprobe<span class="w"> </span>agnocast
+</code></pre></div>
 <p> </p>
 <p><strong>Agnocast heaphook check:</strong></p>
-<p><code>bash
-ls /opt/ros/humble/lib/libagnocast_heaphook.so</code></p>
+<div class="highlight"><pre><span></span><code>ls<span class="w"> </span>/opt/ros/humble/lib/libagnocast_heaphook.so
+</code></pre></div>
 <p>If not found:</p>
-<p><code>bash
-sudo apt install agnocast-heaphook-v2.3  # Match the version in autoware.repos</code></p>
+<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>agnocast-heaphook-v2.3<span class="w">  </span><span class="c1"># Match the version in autoware.repos</span>
+</code></pre></div>
 <p> </p>
 <blockquote>
 <p>The version can be found in the <code>middleware/external/agnocast</code> section of <a href="https://github.com/autowarefoundation/autoware/blob/main/repositories/autoware.repos"><code>autoware.repos</code></a>. For instructions on building and installing from source, see the <a href="https://autowarefoundation.github.io/agnocast_doc/main/environment-setup/">Agnocast Environment Setup guide</a>.</p>
@@ -9543,10 +9368,10 @@ sudo apt install agnocast-heaphook-v2.3  # Match the version in autoware.repos</
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Member variable types: <code>AUTOWARE_*_PTR</code> macros (e.g. <code>AUTOWARE_PUBLISHER_PTR(M)</code>)</li>
 </ul>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Creation: Use <code>agnocast_wrapper::Node</code> member functions <code>create_publisher</code> / <code>create_subscription</code> directly (<strong><code>AUTOWARE_CREATE_*</code> macros are not needed</strong>)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Creation: Use <code>agnocast_wrapper::Node</code> member functions <code>create_publisher</code> / <code>create_subscription</code> (and, for a type-erased topic, <code>create_generic_publisher</code> / <code>create_generic_subscription</code>) directly (<strong><code>AUTOWARE_CREATE_*</code> macros are not needed</strong>)</li>
 </ul>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Callback arguments: <code>const SharedPtr</code> / <code>UniquePtr</code> → <code>AUTOWARE_MESSAGE_CONST_SHARED_PTR</code> / <code>AUTOWARE_MESSAGE_UNIQUE_PTR</code> (callbacks taking <code>const MessageT &amp;</code> can keep their signature unchanged)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Callback arguments: <code>const SharedPtr</code> / <code>UniquePtr</code> → <code>AUTOWARE_MESSAGE_CONST_SHARED_PTR</code> / <code>AUTOWARE_MESSAGE_UNIQUE_PTR</code> (callbacks taking <code>const MessageT &amp;</code> can keep their signature unchanged, and so can <code>Message::ConstSharedPtr</code>)</li>
 </ul>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Message allocation (if publisher exists): <code>std::make_unique&lt;M&gt;()</code> → <code>ALLOCATE_OUTPUT_MESSAGE_UNIQUE(pub_)</code></li>
@@ -9555,7 +9380,7 @@ sudo apt install agnocast-heaphook-v2.3  # Match the version in autoware.repos</
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> Polling subscribers use the <code>polling::</code> free-function API (see Part 2 Section 3.1)</li>
 </ul>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> If the node also uses message_filters, timers, tf2, or diagnostic_updater, they have been migrated to the corresponding <code>autoware::agnocast_wrapper::*</code> wrappers (see the <a href="../../">README</a> for usage and current limitations)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> If the node also uses message_filters, timers, tf2, diagnostic_updater, or an async parameters client, they have been migrated to the corresponding <code>autoware::agnocast_wrapper::*</code> wrappers (see the <a href="../../">README</a> for usage and current limitations)</li>
 </ul>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> If the original CMakeLists.txt used <code>rclcpp_components_register_node()</code>, it has been replaced with <code>autoware_agnocast_wrapper_register_node()</code> (see Part 2 Section 5)</li>
@@ -9647,7 +9472,7 @@ sudo apt install agnocast-heaphook-v2.3  # Match the version in autoware.repos</
 </ul>
 <p> </p>
 <h2 id="3-key-macros">3. Key Macros<a class="headerlink" href="#3-key-macros" title="Permanent link">#</a></h2>
-<p>All macros below are defined in <a href="https://github.com/autowarefoundation/autoware_core/blob/main/common/autoware_agnocast_wrapper/include/autoware/agnocast_wrapper/autoware_agnocast_wrapper.hpp"><code>autoware_agnocast_wrapper.hpp</code></a>.</p>
+<p>All macros below are defined in <a href="../include/autoware/agnocast_wrapper/macros.hpp"><code>macros.hpp</code></a>.</p>
 <p> </p>
 <h3 id="message-pointer-types">Message Pointer Types<a class="headerlink" href="#message-pointer-types" title="Permanent link">#</a></h3>
 <table>
@@ -9705,6 +9530,16 @@ sudo apt install agnocast-heaphook-v2.3  # Match the version in autoware.repos</
 <td><code>Timer::SharedPtr</code></td>
 <td><code>rclcpp::TimerBase::SharedPtr</code></td>
 </tr>
+<tr>
+<td><code>AUTOWARE_GENERIC_PUBLISHER_PTR</code></td>
+<td><code>GenericPublisher::SharedPtr</code></td>
+<td><code>rclcpp::GenericPublisher::SharedPtr</code></td>
+</tr>
+<tr>
+<td><code>AUTOWARE_GENERIC_SUBSCRIPTION_PTR</code></td>
+<td><code>GenericSubscription::SharedPtr</code></td>
+<td><code>rclcpp::GenericSubscription::SharedPtr</code></td>
+</tr>
 </tbody>
 </table>
 <p> </p>
@@ -9743,6 +9578,10 @@ surface), so client and service code needs no per-build spelling:</p>
 <td><code>AUTOWARE_CLIENT_SHARED_FUTURE_AND_REQUEST_ID(SrvT)</code></td>
 <td><code>Client&lt;SrvT&gt;::SharedFutureAndRequestId</code></td>
 </tr>
+<tr>
+<td><code>AUTOWARE_CLIENT_RESPONSE_PTR(SrvT)</code></td>
+<td><code>std::shared_ptr&lt;const SrvT::Response&gt;</code></td>
+</tr>
 </tbody>
 </table>
 <p>Request/response pointer types <strong>do</strong> differ per build:</p>
@@ -9770,13 +9609,11 @@ surface), so client and service code needs no per-build spelling:</p>
 <td><code>message_ptr&lt;Request, …&gt;</code></td>
 <td><code>std::shared_ptr&lt;SrvT::Request&gt;</code></td>
 </tr>
-<tr>
-<td><code>AUTOWARE_CLIENT_RESPONSE_PTR(SrvT)</code></td>
-<td><code>message_ptr&lt;const Response, …&gt;</code></td>
-<td><code>std::shared_ptr&lt;const SrvT::Response&gt;</code></td>
-</tr>
 </tbody>
 </table>
+<p>The client response is a plain <code>std::shared_ptr&lt;const Response&gt;</code> in both builds — the agnocast
+backend aliases the received handle, so nothing is copied. Review point: <strong>the response must not
+outlive the client that produced it</strong>, because that client owns the kernel-side reference.</p>
 <p> </p>
 <h3 id="publishersubscriber-creation">Publisher/Subscriber Creation<a class="headerlink" href="#publishersubscriber-creation" title="Permanent link">#</a></h3>
 <table>
@@ -9819,21 +9656,67 @@ pointer):</p>
 <li><code>AUTOWARE_CREATE_SERVICE2/3/4(service_type, service_name, callback[, qos[, group]])</code> (+ <code>_ON_NODE</code> variants)</li>
 </ul>
 <p> </p>
+<h3 id="generic-type-erased-publishersubscriber-creation">Generic (type-erased) Publisher/Subscriber Creation<a class="headerlink" href="#generic-type-erased-publishersubscriber-creation" title="Permanent link">#</a></h3>
+<p>There is no <code>MessageT</code> to pass as a macro argument here — the topic type is a runtime string
+instead — so these have their own macros rather than reusing <code>AUTOWARE_CREATE_PUBLISHER*</code>/
+<code>AUTOWARE_CREATE_SUBSCRIPTION</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Macro</th>
+<th>ENABLE_AGNOCAST=1 (Agnocast)</th>
+<th>ENABLE_AGNOCAST=0 (ROS 2)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>AUTOWARE_CREATE_GENERIC_PUBLISHER3(topic, topic_type, qos)</code></td>
+<td><code>agnocast_wrapper::create_generic_publisher(...)</code></td>
+<td><code>this-&gt;create_generic_publisher(...)</code></td>
+</tr>
+<tr>
+<td><code>AUTOWARE_CREATE_GENERIC_PUBLISHER4(topic, topic_type, qos, options)</code></td>
+<td><code>agnocast_wrapper::create_generic_publisher(...)</code></td>
+<td><code>this-&gt;create_generic_publisher(...)</code></td>
+</tr>
+<tr>
+<td><code>AUTOWARE_CREATE_GENERIC_SUBSCRIPTION(topic, topic_type, qos, callback, options)</code></td>
+<td><code>agnocast_wrapper::create_generic_subscription(...)</code></td>
+<td><code>this-&gt;create_generic_subscription(...)</code></td>
+</tr>
+</tbody>
+</table>
+<p>Each has an <code>_ON_NODE</code> variant taking the node explicitly as the first argument, same as the typed
+publisher/subscription macros above.</p>
+<p>Review points specific to the generic surface:</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> The subscription callback takes exactly <code>std::shared_ptr&lt;const rclcpp::SerializedMessage&gt;</code> —
+      there is no <code>message_ptr</code> or zero-copy overload, since a type-erased message has no
+      compile-time type to allocate in place.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> <code>options.qos_overriding_options</code> is left default, on both the publisher and the
+      subscription. A non-empty value throws <code>std::invalid_argument</code> at construction: rclcpp's
+      generic publisher/subscription silently ignore it while Agnocast's apply it, so honoring it
+      would behave differently per backend.</li>
+</ul>
+<p> </p>
 <h3 id="31-polling-subscribers-polling-free-functions">3.1 Polling Subscribers (<code>polling::</code> free functions)<a class="headerlink" href="#31-polling-subscribers-polling-free-functions" title="Permanent link">#</a></h3>
 <p>Polling subscribers are <strong>not</strong> created via a macro or a <code>Node</code> member. Use the free function:</p>
-<p>```cpp</p>
-<h1 id="include">include <autoware agnocast_wrapper polling_subscriber.hpp><a class="headerlink" href="#include" title="Permanent link">#</a></autoware></h1>
-<p>namespace polling = autoware::agnocast_wrapper::polling;</p>
-<p>polling::PollingSubscriber<nav_msgs::msg::odometry>::SharedPtr sub_ =
-  polling::create_polling_subscriber<nav_msgs::msg::odometry>(this, "~/input/odometry", 1);</nav_msgs::msg::odometry></nav_msgs::msg::odometry></p>
-<p>// take_data() returns a plain std::shared_ptr<const messaget> in BOTH builds.
-const std::shared_ptr<const nav_msgs::msg::odometry> msg = sub_-&gt;take_data();
-```</const></const></p>
+<div class="highlight"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;autoware/agnocast_wrapper/polling_subscriber.hpp&gt;</span>
+
+<span class="k">namespace</span><span class="w"> </span><span class="nn">polling</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nn">autoware</span><span class="o">::</span><span class="nn">agnocast_wrapper</span><span class="o">::</span><span class="nn">polling</span><span class="p">;</span>
+
+<span class="n">polling</span><span class="o">::</span><span class="n">PollingSubscriber</span><span class="o">&lt;</span><span class="n">nav_msgs</span><span class="o">::</span><span class="n">msg</span><span class="o">::</span><span class="n">Odometry</span><span class="o">&gt;::</span><span class="n">SharedPtr</span><span class="w"> </span><span class="n">sub_</span><span class="w"> </span><span class="o">=</span>
+<span class="w">  </span><span class="n">polling</span><span class="o">::</span><span class="n">create_polling_subscriber</span><span class="o">&lt;</span><span class="n">nav_msgs</span><span class="o">::</span><span class="n">msg</span><span class="o">::</span><span class="n">Odometry</span><span class="o">&gt;</span><span class="p">(</span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="s">"~/input/odometry"</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+
+<span class="c1">// take_data() returns a plain std::shared_ptr&lt;const MessageT&gt; in BOTH builds.</span>
+<span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">shared_ptr</span><span class="o">&lt;</span><span class="k">const</span><span class="w"> </span><span class="n">nav_msgs</span><span class="o">::</span><span class="n">msg</span><span class="o">::</span><span class="n">Odometry</span><span class="o">&gt;</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sub_</span><span class="o">-&gt;</span><span class="n">take_data</span><span class="p">();</span>
+</code></pre></div>
 <p>Review points:</p>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> The receiving variable is <code>std::shared_ptr&lt;const MessageT&gt;</code>, not a <code>message_ptr</code> or <code>AUTOWARE_MESSAGE_CONST_SHARED_PTR</code>.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> The <strong>policy tag</strong> is preserved from the original code. <code>polling_policy::Latest</code> (the default) re-delivers the cached message every call; <code>polling_policy::Newest</code> returns <code>nullptr</code> until a new message arrives.</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> <code>polling_policy::All</code> is rejected at compile time — <code>take_data()</code> returns a single message, not a vector.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> The receiving variable is <code>std::shared_ptr&lt;const MessageT&gt;</code>, not a <code>message_ptr</code> or <code>AUTOWARE_MESSAGE_CONST_SHARED_PTR</code>. With <code>polling_policy::All</code> it is a <code>std::vector</code> of them.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> The <strong>policy tag</strong> is preserved from the original code. <code>polling_policy::Latest</code> (the default) re-delivers the cached message every call; <code>polling_policy::Newest</code> returns <code>nullptr</code> until a new message arrives; <code>polling_policy::All</code> returns every pending message, oldest first.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> The QoS history depth is 1 for <code>polling_policy::Latest</code> and <code>polling_policy::Newest</code> — any other depth throws <code>std::invalid_argument</code> at construction. <code>polling_policy::All</code> accepts any depth except 0 and <code>KeepAll</code>.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled><span class="task-list-indicator"></span></label> <code>take_data()</code> is called from a single thread, or from callbacks in one mutually exclusive callback group — it is not synchronized, the same as <code>autoware_utils_rclcpp</code>.</li>
 </ul>
 <p> </p>
 <h3 id="message-allocation">Message Allocation<a class="headerlink" href="#message-allocation" title="Permanent link">#</a></h3>
@@ -9888,48 +9771,51 @@ const std::shared_ptr<const nav_msgs::msg::odometry> msg = sub_-&gt;take_data();
 <h3 id="method-1-macro-free-function-api">Method 1: Macro + Free Function API<a class="headerlink" href="#method-1-macro-free-function-api" title="Permanent link">#</a></h3>
 <p>Used to apply Agnocast to specific topics only on an existing <code>rclcpp::Node</code>. Wraps individual Publishers/Subscribers without changing the entire node.</p>
 <p><strong>Usage example:</strong></p>
-<p>```cpp</p>
-<h1 id="include_1">include <autoware agnocast_wrapper autoware_agnocast_wrapper.hpp><a class="headerlink" href="#include_1" title="Permanent link">#</a></autoware></h1>
-<p>class MyNode : public rclcpp::Node  // Remains rclcpp::Node
-{
-  AUTOWARE_PUBLISHER_PTR(PointCloud2) pub_;</p>
-<p>void setup() {
-    pub_ = AUTOWARE_CREATE_PUBLISHER3(PointCloud2, "output", qos, options);
-  }</p>
-<p>void callback(AUTOWARE_MESSAGE_UNIQUE_PTR(const PointCloud2) &amp;&amp; msg) {
-    auto output = ALLOCATE_OUTPUT_MESSAGE_UNIQUE(pub_);
-    // ... processing ...
-    pub_-&gt;publish(std::move(output));
-  }
-};
-```</p>
+<div class="highlight"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;autoware/agnocast_wrapper/autoware_agnocast_wrapper.hpp&gt;</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MyNode</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">rclcpp</span><span class="o">::</span><span class="n">Node</span><span class="w">  </span><span class="c1">// Remains rclcpp::Node</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="n">AUTOWARE_PUBLISHER_PTR</span><span class="p">(</span><span class="n">PointCloud2</span><span class="p">)</span><span class="w"> </span><span class="n">pub_</span><span class="p">;</span>
+
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="nf">setup</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">pub_</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">AUTOWARE_CREATE_PUBLISHER3</span><span class="p">(</span><span class="n">PointCloud2</span><span class="p">,</span><span class="w"> </span><span class="s">"output"</span><span class="p">,</span><span class="w"> </span><span class="n">qos</span><span class="p">,</span><span class="w"> </span><span class="n">options</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="kt">void</span><span class="w"> </span><span class="nf">callback</span><span class="p">(</span><span class="n">AUTOWARE_MESSAGE_UNIQUE_PTR</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">PointCloud2</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">msg</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">auto</span><span class="w"> </span><span class="n">output</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ALLOCATE_OUTPUT_MESSAGE_UNIQUE</span><span class="p">(</span><span class="n">pub_</span><span class="p">);</span>
+<span class="w">    </span><span class="c1">// ... processing ...</span>
+<span class="w">    </span><span class="n">pub_</span><span class="o">-&gt;</span><span class="n">publish</span><span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="n">move</span><span class="p">(</span><span class="n">output</span><span class="p">));</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">};</span>
+</code></pre></div>
 <p><strong>CMakeLists.txt:</strong></p>
-<p><code>cmake
-find_package(autoware_agnocast_wrapper REQUIRED)
-ament_target_dependencies(target autoware_agnocast_wrapper)
-autoware_agnocast_wrapper_setup(target)</code></p>
+<div class="highlight"><pre><span></span><code><span class="nb">find_package</span><span class="p">(</span><span class="s">autoware_agnocast_wrapper</span><span class="w"> </span><span class="s">REQUIRED</span><span class="p">)</span>
+<span class="nb">ament_target_dependencies</span><span class="p">(</span><span class="s">target</span><span class="w"> </span><span class="s">autoware_agnocast_wrapper</span><span class="p">)</span>
+<span class="nb">autoware_agnocast_wrapper_setup</span><span class="p">(</span><span class="s">target</span><span class="p">)</span>
+</code></pre></div>
 <p> </p>
 <h3 id="method-2-agnocast_wrappernode-inheritance">Method 2: agnocast_wrapper::Node Inheritance<a class="headerlink" href="#method-2-agnocast_wrappernode-inheritance" title="Permanent link">#</a></h3>
 <p>Used to transparently switch the entire node between <code>rclcpp::Node</code> and <a href="https://github.com/autowarefoundation/agnocast/blob/main/docs/agnocast_node_interface_comparison.md"><code>agnocast::Node</code></a>. The node wrapper automatically selects the appropriate implementation based on the <code>ENABLE_AGNOCAST</code> environment variable at runtime.</p>
 <p><strong>Usage example:</strong></p>
-<p>```cpp</p>
-<h1 id="include_2">include <autoware agnocast_wrapper node.hpp><a class="headerlink" href="#include_2" title="Permanent link">#</a></autoware></h1>
-<p>class MyNode : public autoware::agnocast_wrapper::Node  // Inherits Node wrapper
-{
-public:
-  explicit MyNode(const rclcpp::NodeOptions &amp; options)
-  : Node("my_node", options)
-  {
-    pub_ = create_publisher<std_msgs::msg::string>("output", 10);
-    sub_ = create_subscription<std_msgs::msg::string>(
-      "input", 10,
-      <a href="AUTOWARE_MESSAGE_CONST_SHARED_PTR(std_msgs::msg::String)%20&amp;&amp;%20msg">this</a> { /<em> ... </em>/ });
-  }</std_msgs::msg::string></std_msgs::msg::string></p>
-<p>private:
-  AUTOWARE_PUBLISHER_PTR(std_msgs::msg::String) pub_;
-  AUTOWARE_SUBSCRIPTION_PTR(std_msgs::msg::String) sub_;
-};
-```</p>
+<div class="highlight"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;autoware/agnocast_wrapper/node.hpp&gt;</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MyNode</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">autoware</span><span class="o">::</span><span class="n">agnocast_wrapper</span><span class="o">::</span><span class="n">Node</span><span class="w">  </span><span class="c1">// Inherits Node wrapper</span>
+<span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">  </span><span class="k">explicit</span><span class="w"> </span><span class="n">MyNode</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">rclcpp</span><span class="o">::</span><span class="n">NodeOptions</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">options</span><span class="p">)</span>
+<span class="w">  </span><span class="o">:</span><span class="w"> </span><span class="n">Node</span><span class="p">(</span><span class="s">"my_node"</span><span class="p">,</span><span class="w"> </span><span class="n">options</span><span class="p">)</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="n">pub_</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">create_publisher</span><span class="o">&lt;</span><span class="n">std_msgs</span><span class="o">::</span><span class="n">msg</span><span class="o">::</span><span class="n">String</span><span class="o">&gt;</span><span class="p">(</span><span class="s">"output"</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">);</span>
+<span class="w">    </span><span class="n">sub_</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">create_subscription</span><span class="o">&lt;</span><span class="n">std_msgs</span><span class="o">::</span><span class="n">msg</span><span class="o">::</span><span class="n">String</span><span class="o">&gt;</span><span class="p">(</span>
+<span class="w">      </span><span class="s">"input"</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">,</span>
+<span class="w">      </span><span class="p">[</span><span class="k">this</span><span class="p">](</span><span class="n">AUTOWARE_MESSAGE_CONST_SHARED_PTR</span><span class="p">(</span><span class="n">std_msgs</span><span class="o">::</span><span class="n">msg</span><span class="o">::</span><span class="n">String</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">msg</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="cm">/* ... */</span><span class="w"> </span><span class="p">});</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="k">private</span><span class="o">:</span>
+<span class="w">  </span><span class="n">AUTOWARE_PUBLISHER_PTR</span><span class="p">(</span><span class="n">std_msgs</span><span class="o">::</span><span class="n">msg</span><span class="o">::</span><span class="n">String</span><span class="p">)</span><span class="w"> </span><span class="n">pub_</span><span class="p">;</span>
+<span class="w">  </span><span class="n">AUTOWARE_SUBSCRIPTION_PTR</span><span class="p">(</span><span class="n">std_msgs</span><span class="o">::</span><span class="n">msg</span><span class="o">::</span><span class="n">String</span><span class="p">)</span><span class="w"> </span><span class="n">sub_</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
 <p> </p>
 <h3 id="comparison-table">Comparison Table<a class="headerlink" href="#comparison-table" title="Permanent link">#</a></h3>
 <table>
@@ -9966,18 +9852,18 @@ public:
 <p> </p>
 <h3 id="method-2-behavior-with-enable_agnocast0">Method 2 Behavior with ENABLE_AGNOCAST=0<a class="headerlink" href="#method-2-behavior-with-enable_agnocast0" title="Permanent link">#</a></h3>
 <p>When built with <code>ENABLE_AGNOCAST=0</code> (or unset), <a href="https://github.com/autowarefoundation/autoware_core/blob/main/common/autoware_agnocast_wrapper/include/autoware/agnocast_wrapper/node.hpp"><code>node.hpp</code></a> defines <code>autoware::agnocast_wrapper::Node</code> as a <strong>real class that owns an internal <code>rclcpp::Node</code> and forwards a curated set of members to it</strong>. It is <em>not</em> a typedef for <code>rclcpp::Node</code>, and it does not derive from <code>rclcpp::Node</code> in either build:</p>
-<p>```cpp
-// node.hpp when ENABLE_AGNOCAST=0 (simplified)
-class Node
-{
-public:
-  explicit Node(const std::string &amp; node_name, const rclcpp::NodeOptions &amp; options = {});
-  // ... the same curated member set as the ENABLE_AGNOCAST=1 Node ...
-  std::shared_ptr<rclcpp::node> get_rclcpp_node() const { return node_; }</rclcpp::node></p>
-<p>private:
-  std::shared_ptr<rclcpp::node> node_;
-};
-```</rclcpp::node></p>
+<div class="highlight"><pre><span></span><code><span class="c1">// node.hpp when ENABLE_AGNOCAST=0 (simplified)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Node</span>
+<span class="p">{</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">  </span><span class="k">explicit</span><span class="w"> </span><span class="n">Node</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">node_name</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">rclcpp</span><span class="o">::</span><span class="n">NodeOptions</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">options</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{});</span>
+<span class="w">  </span><span class="c1">// ... the same curated member set as the ENABLE_AGNOCAST=1 Node ...</span>
+<span class="w">  </span><span class="n">std</span><span class="o">::</span><span class="n">shared_ptr</span><span class="o">&lt;</span><span class="n">rclcpp</span><span class="o">::</span><span class="n">Node</span><span class="o">&gt;</span><span class="w"> </span><span class="n">get_rclcpp_node</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">node_</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+
+<span class="k">private</span><span class="o">:</span>
+<span class="w">  </span><span class="n">std</span><span class="o">::</span><span class="n">shared_ptr</span><span class="o">&lt;</span><span class="n">rclcpp</span><span class="o">::</span><span class="n">Node</span><span class="o">&gt;</span><span class="w"> </span><span class="n">node_</span><span class="p">;</span>
+<span class="p">};</span>
+</code></pre></div>
 <p>This is deliberate: if the <code>=0</code> build aliased or derived from <code>rclcpp::Node</code>, the full <code>rclcpp::Node</code> API would leak into it, and a node could compile under <code>=0</code> while using members that do not exist under <code>=1</code>.</p>
 <p>Two consequences to keep in mind while reviewing:</p>
 <ul>
@@ -10009,18 +9895,20 @@ public:
 <p>There is no <code>&lt;EXECUTABLE&gt;_component</code> target. Launch files should always reference <code>&lt;EXECUTABLE&gt;</code>, which
 is the same name in both modes.</p>
 </blockquote>
+<p>In both modes the macro also registers an <code>autoware_node_plugins</code> resource mapping <code>&lt;EXECUTABLE&gt;</code> to
+its component class and to the <code>ENABLE_AGNOCAST</code> it was built with, which <code>&lt;autoware_node&gt;</code> reads.</p>
 <p>Note that the macro applies <code>autoware_agnocast_wrapper_setup()</code> to <strong>both</strong> the component library and the
 generated executable. Both need <code>USE_AGNOCAST_ENABLED</code> defined for ABI consistency, and
 <code>ament_target_dependencies()</code> does not propagate the wrapper's <code>PUBLIC</code> compile definitions.</p>
 <p> </p>
 <p><strong>Usage example:</strong></p>
-<p><code>cmake
-autoware_agnocast_wrapper_register_node(my_node_component
-  PLUGIN "my_package::MyNode"
-  EXECUTABLE my_node
-  ROS2_EXECUTOR SingleThreadedExecutor
-  AGNOCAST_EXECUTOR SingleThreadedAgnocastExecutor
-)</code></p>
+<div class="highlight"><pre><span></span><code><span class="nb">autoware_agnocast_wrapper_register_node</span><span class="p">(</span><span class="s">my_node_component</span>
+<span class="w">  </span><span class="s">PLUGIN</span><span class="w"> </span><span class="s2">"my_package::MyNode"</span>
+<span class="w">  </span><span class="s">EXECUTABLE</span><span class="w"> </span><span class="s">my_node</span>
+<span class="w">  </span><span class="s">ROS2_EXECUTOR</span><span class="w"> </span><span class="s">SingleThreadedExecutor</span>
+<span class="w">  </span><span class="s">AGNOCAST_EXECUTOR</span><span class="w"> </span><span class="s">SingleThreadedAgnocastExecutor</span>
+<span class="p">)</span>
+</code></pre></div>
 <p> </p>
 <h3 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">#</a></h3>
 <table>
@@ -10118,6 +10006,9 @@ autoware_agnocast_wrapper_register_node(my_node_component
 <p> </p>
 <h2 id="7-component_container-selection-agnocast_envlaunchxml">7. component_container Selection (agnocast_env.launch.xml)<a class="headerlink" href="#7-component_container-selection-agnocast_envlaunchxml" title="Permanent link">#</a></h2>
 <p>By including <code>agnocast_env.launch.xml</code>, the appropriate component container is automatically selected based on the <code>ENABLE_AGNOCAST</code> environment variable.</p>
+<p>An <code>agnocast_wrapper::Node</code> node cannot be loaded into a container on Agnocast. For such a node,
+the <code>&lt;autoware_node&gt;</code> launch action writes the container form and the standalone form at once; see
+<a href="../../#switching-one-node-between-standalone-and-a-component-container">Switching One Node Between Standalone and a Component Container</a>.</p>
 <p> </p>
 <h3 id="provided-variables">Provided Variables<a class="headerlink" href="#provided-variables" title="Permanent link">#</a></h3>
 <table>
@@ -10170,40 +10061,41 @@ autoware_agnocast_wrapper_register_node(my_node_component
 <p>Both an XML launch file (<code>agnocast_env.launch.xml</code>) and a Python launch file (<code>agnocast_env.launch.py</code>) are provided. Choose whichever matches the format of your existing launch files. Both provide the same variables (<code>ld_preload_value</code> / <code>container_package</code> / <code>container_executable</code>).</p>
 <p> </p>
 <p><strong>XML launch file:</strong></p>
-<p>```xml
-<include file="$(find-pkg-share autoware_agnocast_wrapper)/launch/agnocast_env.launch.xml">
-  <arg name="use_multithread" value="true"></arg>
-</include></p>
-<p><node_container pkg="&lt;span class=" arithmatex">\((var container_package)" exec="\)(var container_executable)" name="my_container"&gt;
-  <env name="LD_PRELOAD" value="$(var ld_preload_value)"></env>
-</node_container>
-```</p>
+<div class="highlight"><pre><span></span><code><span class="nt">&lt;include</span><span class="w"> </span><span class="na">file=</span><span class="s">"$(find-pkg-share autoware_agnocast_wrapper)/launch/agnocast_env.launch.xml"</span><span class="nt">&gt;</span>
+<span class="w">  </span><span class="nt">&lt;arg</span><span class="w"> </span><span class="na">name=</span><span class="s">"use_multithread"</span><span class="w"> </span><span class="na">value=</span><span class="s">"true"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;/include&gt;</span>
+
+<span class="nt">&lt;node_container</span><span class="w"> </span><span class="na">pkg=</span><span class="s">"$(var container_package)"</span><span class="w"> </span><span class="na">exec=</span><span class="s">"$(var container_executable)"</span><span class="w"> </span><span class="na">name=</span><span class="s">"my_container"</span><span class="nt">&gt;</span>
+<span class="w">  </span><span class="nt">&lt;env</span><span class="w"> </span><span class="na">name=</span><span class="s">"LD_PRELOAD"</span><span class="w"> </span><span class="na">value=</span><span class="s">"$(var ld_preload_value)"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;/node_container&gt;</span>
+</code></pre></div>
 <p> </p>
 <p><strong>Python launch file:</strong></p>
-<p>```python
-from launch.actions import IncludeLaunchDescription
-from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch.substitutions import LaunchConfiguration
-from ament_index_python.packages import get_package_share_directory</p>
-<h1 id="include-agnocast_envlaunchpy">Include agnocast_env.launch.py<a class="headerlink" href="#include-agnocast_envlaunchpy" title="Permanent link">#</a></h1>
-<p>agnocast_env = IncludeLaunchDescription(
-    PythonLaunchDescriptionSource(
-        os.path.join(
-            get_package_share_directory('autoware_agnocast_wrapper'),
-            'launch', 'agnocast_env.launch.py'
-        )
-    ),
-    launch_arguments={'use_multithread': 'true'}.items(),
-)</p>
-<h1 id="use-the-provided-variables">Use the provided variables<a class="headerlink" href="#use-the-provided-variables" title="Permanent link">#</a></h1>
-<p>container = ComposableNodeContainer(
-    name='my_container',
-    package=LaunchConfiguration('container_package'),
-    executable=LaunchConfiguration('container_executable'),
-    additional_env={'LD_PRELOAD': LaunchConfiguration('ld_preload_value')},
-    # ...
-)
-```</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">launch.actions</span><span class="w"> </span><span class="kn">import</span> <span class="n">IncludeLaunchDescription</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">launch.launch_description_sources</span><span class="w"> </span><span class="kn">import</span> <span class="n">PythonLaunchDescriptionSource</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">launch.substitutions</span><span class="w"> </span><span class="kn">import</span> <span class="n">LaunchConfiguration</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">ament_index_python.packages</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_package_share_directory</span>
+
+<span class="c1"># Include agnocast_env.launch.py</span>
+<span class="n">agnocast_env</span> <span class="o">=</span> <span class="n">IncludeLaunchDescription</span><span class="p">(</span>
+    <span class="n">PythonLaunchDescriptionSource</span><span class="p">(</span>
+        <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span>
+            <span class="n">get_package_share_directory</span><span class="p">(</span><span class="s1">'autoware_agnocast_wrapper'</span><span class="p">),</span>
+            <span class="s1">'launch'</span><span class="p">,</span> <span class="s1">'agnocast_env.launch.py'</span>
+        <span class="p">)</span>
+    <span class="p">),</span>
+    <span class="n">launch_arguments</span><span class="o">=</span><span class="p">{</span><span class="s1">'use_multithread'</span><span class="p">:</span> <span class="s1">'true'</span><span class="p">}</span><span class="o">.</span><span class="n">items</span><span class="p">(),</span>
+<span class="p">)</span>
+
+<span class="c1"># Use the provided variables</span>
+<span class="n">container</span> <span class="o">=</span> <span class="n">ComposableNodeContainer</span><span class="p">(</span>
+    <span class="n">name</span><span class="o">=</span><span class="s1">'my_container'</span><span class="p">,</span>
+    <span class="n">package</span><span class="o">=</span><span class="n">LaunchConfiguration</span><span class="p">(</span><span class="s1">'container_package'</span><span class="p">),</span>
+    <span class="n">executable</span><span class="o">=</span><span class="n">LaunchConfiguration</span><span class="p">(</span><span class="s1">'container_executable'</span><span class="p">),</span>
+    <span class="n">additional_env</span><span class="o">=</span><span class="p">{</span><span class="s1">'LD_PRELOAD'</span><span class="p">:</span> <span class="n">LaunchConfiguration</span><span class="p">(</span><span class="s1">'ld_preload_value'</span><span class="p">)},</span>
+    <span class="c1"># ...</span>
+<span class="p">)</span>
+</code></pre></div>
 <p> </p>
 <h3 id="parameters_1">Parameters<a class="headerlink" href="#parameters_1" title="Permanent link">#</a></h3>
 <table>
@@ -10236,26 +10128,26 @@ from ament_index_python.packages import get_package_share_directory</p>
 <h2 id="8-build-and-execution-procedures">8. Build and Execution Procedures<a class="headerlink" href="#8-build-and-execution-procedures" title="Permanent link">#</a></h2>
 <p> </p>
 <h3 id="build-with-agnocast-disabled-default">Build with Agnocast Disabled (default)<a class="headerlink" href="#build-with-agnocast-disabled-default" title="Permanent link">#</a></h3>
-<p><code>bash
-unset ENABLE_AGNOCAST  # or export ENABLE_AGNOCAST=0
-colcon build --symlink-install --cmake-args -DCMAKE_BUILD_TYPE=Release</code></p>
+<div class="highlight"><pre><span></span><code><span class="nb">unset</span><span class="w"> </span>ENABLE_AGNOCAST<span class="w">  </span><span class="c1"># or export ENABLE_AGNOCAST=0</span>
+colcon<span class="w"> </span>build<span class="w"> </span>--symlink-install<span class="w"> </span>--cmake-args<span class="w"> </span>-DCMAKE_BUILD_TYPE<span class="o">=</span>Release
+</code></pre></div>
 <p> </p>
 <h3 id="build-with-agnocast-enabled">Build with Agnocast Enabled<a class="headerlink" href="#build-with-agnocast-enabled" title="Permanent link">#</a></h3>
-<p><code>bash
-export ENABLE_AGNOCAST=1
-colcon build --symlink-install --cmake-args -DCMAKE_BUILD_TYPE=Release</code></p>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">ENABLE_AGNOCAST</span><span class="o">=</span><span class="m">1</span>
+colcon<span class="w"> </span>build<span class="w"> </span>--symlink-install<span class="w"> </span>--cmake-args<span class="w"> </span>-DCMAKE_BUILD_TYPE<span class="o">=</span>Release
+</code></pre></div>
 <p> </p>
 <h3 id="run-with-agnocast-enabled">Run with Agnocast Enabled<a class="headerlink" href="#run-with-agnocast-enabled" title="Permanent link">#</a></h3>
-<p><code>bash
-export ENABLE_AGNOCAST=1
-source ~/autoware/install/setup.bash
-ros2 launch autoware_launch ...</code></p>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">ENABLE_AGNOCAST</span><span class="o">=</span><span class="m">1</span>
+<span class="nb">source</span><span class="w"> </span>~/autoware/install/setup.bash
+ros2<span class="w"> </span>launch<span class="w"> </span>autoware_launch<span class="w"> </span>...
+</code></pre></div>
 <p> </p>
 <h3 id="run-with-agnocast-disabled-after-building-with-enable_agnocast1">Run with Agnocast Disabled (after building with ENABLE_AGNOCAST=1)<a class="headerlink" href="#run-with-agnocast-disabled-after-building-with-enable_agnocast1" title="Permanent link">#</a></h3>
-<p><code>bash
-export ENABLE_AGNOCAST=0  # or unset ENABLE_AGNOCAST
-source ~/autoware/install/setup.bash
-ros2 launch autoware_launch ...</code></p>
+<div class="highlight"><pre><span></span><code><span class="nb">export</span><span class="w"> </span><span class="nv">ENABLE_AGNOCAST</span><span class="o">=</span><span class="m">0</span><span class="w">  </span><span class="c1"># or unset ENABLE_AGNOCAST</span>
+<span class="nb">source</span><span class="w"> </span>~/autoware/install/setup.bash
+ros2<span class="w"> </span>launch<span class="w"> </span>autoware_launch<span class="w"> </span>...
+</code></pre></div>
 <p> </p>
 <h2 id="9-references">9. References<a class="headerlink" href="#9-references" title="Permanent link">#</a></h2>
 <ul>
@@ -10340,13 +10232,13 @@ ros2 launch autoware_launch ...</code></p>
         
         
           
-          <a href="../../../autoware_component_interface_specs/" class="md-footer__link md-footer__link--next" aria-label="Next: autoware_component_interface_specs">
+          <a href="../../../autoware_component_interface_admission/" class="md-footer__link md-footer__link--next" aria-label="Next: autoware_component_interface_admission">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                autoware_component_interface_specs
+                autoware_component_interface_admission
               </div>
             </div>
             <div class="md-footer__button md-icon">
